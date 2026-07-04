@@ -1,0 +1,9 @@
+{
+  "provider": "ollama",
+  "model": "llama3.2:1b",
+  "api_key": "",
+  "auto_save": true,
+  "dark_mode": true,
+  "auto_execute": true,
+  "stream_responses": true
+}
